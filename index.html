@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下飯科普 Upload Tool</title>
+<style>
+:root{--bg:#0e1420;--card:#161d2e;--ink:#edf2fa;--mute:#8c99b3;--acc:#4fd1c5;--amb:#f6ad55}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:28px;margin:0 0 4px} h2{font-size:20px;color:var(--acc);margin:28px 0 8px}
+.card{background:var(--card);border-radius:12px;padding:20px 22px;margin:16px 0}
+.yt{display:inline-flex;align-items:center;gap:10px;border:1px solid #2a3348;border-radius:999px;padding:6px 14px;color:var(--ink)}
+.yt b{background:#ff0000;color:#fff;border-radius:6px;padding:0 8px;font-size:14px}
+a{color:var(--amb)} .mute{color:var(--mute);font-size:14px}
+footer{margin-top:40px;border-top:1px solid #2a3348;padding-top:16px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body><main>
+<h1>下飯科普 Upload Tool</h1>
+<p class="mute">An internal tool for the YouTube channel 下飯科普 (youtube.com/@xiafankepu)</p>
+
+<p class="yt"><b>YouTube</b> This tool uses YouTube API Services</p>
+
+<div class="card">
+<h2>What it does</h2>
+<p>這是「下飯科普」頻道主自己使用的內部工具（command-line script），只用在頻道主自己擁有的 YouTube 頻道。它會：</p>
+<ul>
+<li>把頻道主自己製作的影片上傳到自己的頻道（<code>videos.insert</code>）</li>
+<li>設定影片縮圖（<code>thumbnails.set</code>）與字幕（<code>captions.insert</code>）</li>
+<li>依頻道主指定的時間排程公開</li>
+</ul>
+<p>This is a private, internal command-line tool used only by the owner of the YouTube channel 下飯科普. It uploads videos the owner produces to the owner's own channel, sets their thumbnails and captions, and schedules publishing. It has no other users, no public sign-up, and does not access any other channel or user's data. Every upload is reviewed and approved by the owner before it is published.</p>
+</div>
+
+<div class="card">
+<h2>Policies</h2>
+<ul>
+<li><a href="privacy.html">Privacy Policy 隱私權政策</a></li>
+<li><a href="terms.html">Terms of Service 服務條款</a></li>
+<li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+</div>
+
+<footer>
+<a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="https://github.com/shihjimmy/xiafankepu-tool/issues">GitHub Issues</a>
+</footer>
+</main></body>
+</html>
